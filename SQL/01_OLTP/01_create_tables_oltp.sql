@@ -65,6 +65,7 @@ CREATE TABLE atendimentos (
   "diagnostico_id" int,
   "unidade_hospitalar_id" int,
   "leito_alocado_id" int,
+  "cid_id" int,
   "convenio_id" int NOT NULL,
   "numero_protocolo" varchar(40) UNIQUE NOT NULL,
   "tipo_atendimento" varchar(30) NOT NULL,

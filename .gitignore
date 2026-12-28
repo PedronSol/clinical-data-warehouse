@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+data/seed/*.csv
+.env
+
+.vscode
