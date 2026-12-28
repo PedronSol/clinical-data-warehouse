@@ -42,3 +42,8 @@ Ao clonar por este método, uma cópia local deste repositório será adicionada
 ## Como Executar
 
 ## Estrutura do Projeto
+
+### Modelo Lógico do Banco de Dados
+<img width="1256" height="1170" alt="Clinical Data Warehouse" src="https://github.com/user-attachments/assets/644a0ff5-c9e0-4291-bcea-d51fc8f64f60" />
+
+
