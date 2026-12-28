@@ -63,8 +63,8 @@ CREATE TABLE atendimentos (
   "paciente_id" int NOT NULL,
   "medico_id" int,
   "diagnostico_id" int,
-  "unidade_hospitalar_id" int,
-  "leito_alocado_id" int,
+  "unidade_id" int,
+  "leito_id" int,
   "cid_id" int,
   "convenio_id" int NOT NULL,
   "numero_protocolo" varchar(40) UNIQUE NOT NULL,
@@ -89,9 +89,9 @@ ALTER TABLE "atendimentos" ADD FOREIGN KEY ("medico_id") REFERENCES "medicos" ("
 
 ALTER TABLE "atendimentos" ADD FOREIGN KEY ("diagnostico_id") REFERENCES "diagnosticos_cid" ("cid_id") DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "atendimentos" ADD FOREIGN KEY ("unidade_hospitalar_id") REFERENCES "unidades_hospitalares" ("unidade_id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "atendimentos" ADD FOREIGN KEY ("unidade_id") REFERENCES "unidades_hospitalares" ("unidade_id") DEFERRABLE INITIALLY IMMEDIATE;
 
-ALTER TABLE "atendimentos" ADD FOREIGN KEY ("leito_alocado_id") REFERENCES "leitos" ("leito_id") DEFERRABLE INITIALLY IMMEDIATE;
+ALTER TABLE "atendimentos" ADD FOREIGN KEY ("leito_id") REFERENCES "leitos" ("leito_id") DEFERRABLE INITIALLY IMMEDIATE;
 
 ALTER TABLE "atendimentos" ADD FOREIGN KEY ("convenio_id") REFERENCES "convenios" ("convenio_id") DEFERRABLE INITIALLY IMMEDIATE;
 

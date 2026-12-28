@@ -6,7 +6,7 @@ services:
     environment:
       POSTGRES_DB: clinical_dw_db
       POSTGRES_USER: clinical_user
-      POSTGRES_PASSWORD: PostgresSQL2026
+      POSTGRES_PASSWORD: PostgreSQL2026
       TZ: America/Fortaleza
     ports:
       - "5432:5432"
@@ -19,5 +19,21 @@ services:
       timeout: 5s
       retries: 5
 
+  seeder:
+    build:
+      context: .
+      dockerfile: scripts/Dockerfile.seeder
+    container_name: clinical-dw-seeder
+    restart: "no"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      PGHOST: postgres
+      PGPORT: 5432
+      PGDATABASE: clinical_dw_db
+      PGUSER: clinical_user
+      PGPASSWORD: PostgreSQL2026
+      
 volumes:
   pgdata: {}
