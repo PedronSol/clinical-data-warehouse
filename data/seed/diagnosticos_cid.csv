@@ -1,0 +1,11 @@
+cid_id,codigo_cid10,descricao,capitulo,grupo_cronico
+1,J06.9,Infecção aguda das vias aéreas superiores,Doenças do aparelho respiratório,False
+2,I10,Hipertensão essencial (primária),Doenças do aparelho circulatório,True
+3,E11.9,Diabetes mellitus tipo 2 sem complicações,Doenças endócrinas e metabólicas,True
+4,K29.7,Gastrite não especificada,Doenças do aparelho digestivo,False
+5,S52.5,Fratura da extremidade distal do rádio,Lesões e envenenamentos,False
+6,R10.4,Outras dores abdominais e as não especificadas,Sintomas e sinais anormais,False
+7,J18.9,Pneumonia não especificada,Doenças do aparelho respiratório,False
+8,N39.0,Infecção do trato urinário de localização não especificada,Doenças do aparelho geniturinário,False
+9,I21.9,Infarto agudo do miocárdio não especificado,Doenças do aparelho circulatório,True
+10,G43.9,Enxaqueca não especificada,Doenças do sistema nervoso,True

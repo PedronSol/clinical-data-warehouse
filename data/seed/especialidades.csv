@@ -1,0 +1,9 @@
+especialidade_id,codigo_cbo,nome,is_ativa
+1,2251-25,Clínica Médica,True
+2,2251-20,Cardiologia,True
+3,2252-50,Ortopedia e Traumatologia,True
+4,2251-70,Pediatria,True
+5,2251-55,Endocrinologia,True
+6,2251-42,Geriatria,True
+7,2252-25,Cirurgia Geral,True
+8,2251-65,Gastroenterologia,False

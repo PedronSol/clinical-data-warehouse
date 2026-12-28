@@ -1,0 +1,81 @@
+medico_id,especialidade_id,crm,nome_completo,is_ativo,data_admissao
+1,6,CRM-84810/RN,Dr(a). Apollo Sousa,True,2022-11-13
+2,1,CRM-30256/RN,Dr(a). Henry Gabriel Carvalho,True,2016-08-31
+3,4,CRM-72482/RN,Dr(a). Yago Borges,True,2024-07-08
+4,5,CRM-13280/RN,Dr(a). Ana Beatriz Alves,True,2022-01-13
+5,6,CRM-74563/RN,Dr(a). Igor Montenegro,True,2013-08-01
+6,5,CRM-55987/RN,Dr(a). Gael Henrique Silva,True,2022-03-25
+7,2,CRM-1851/RN,Dr(a). Dra. Mariah Câmara,True,2023-01-17
+8,2,CRM-45597/RN,Dr(a). Lara Abreu,False,2019-08-19
+9,4,CRM-45118/RN,Dr(a). Otávio Fernandes,True,2024-11-24
+10,7,CRM-46082/RN,Dr(a). Henrique Teixeira,True,2016-09-18
+11,4,CRM-61217/RN,Dr(a). Caleb Garcia,True,2017-09-18
+12,5,CRM-39427/RN,Dr(a). Dr. João Aparecida,True,2013-08-19
+13,6,CRM-48400/RN,Dr(a). Zoe Campos,True,2024-05-27
+14,3,CRM-87673/RN,Dr(a). Yuri da Rocha,False,2018-06-06
+15,4,CRM-31512/RN,Dr(a). Maria Cecília Oliveira,True,2026-02-05
+16,2,CRM-84320/RN,Dr(a). Srta. Ana Clara Ribeiro,True,2015-04-05
+17,6,CRM-28460/RN,Dr(a). Bruno da Conceição,False,2015-11-13
+18,6,CRM-85939/RN,Dr(a). Mateus da Mota,True,2026-09-24
+19,4,CRM-96568/RN,Dr(a). Maria Clara Castro,True,2019-09-14
+20,2,CRM-84886/RN,Dr(a). Sr. João Felipe Sampaio,True,2018-04-15
+21,1,CRM-8331/RN,Dr(a). Ana Sophia Pereira,True,2023-08-14
+22,2,CRM-53581/RN,Dr(a). Vitor Siqueira,True,2022-10-16
+23,3,CRM-75341/RN,Dr(a). Ravi Garcia,True,2016-02-26
+24,6,CRM-66435/RN,Dr(a). Hellena Rodrigues,True,2016-07-31
+25,6,CRM-35718/RN,Dr(a). Ian Andrade,True,2017-07-04
+26,4,CRM-35438/RN,Dr(a). Dr. João Felipe Azevedo,True,2025-09-07
+27,2,CRM-53350/RN,Dr(a). Luara Cunha,True,2015-07-31
+28,7,CRM-12915/RN,Dr(a). Maria Laura Ramos,True,2023-02-20
+29,6,CRM-83240/RN,Dr(a). João Carvalho,True,2019-10-18
+30,5,CRM-9326/RN,Dr(a). Dra. Zoe da Luz,False,2016-03-08
+31,5,CRM-70352/RN,Dr(a). Mariane Pacheco,True,2024-09-11
+32,1,CRM-2504/RN,Dr(a). Sr. Davi Miguel Moraes,True,2018-10-13
+33,7,CRM-71381/RN,Dr(a). Benicio Camargo,True,2020-05-20
+34,2,CRM-15621/RN,Dr(a). Eduarda Vieira,True,2014-08-03
+35,3,CRM-95646/RN,Dr(a). Ana Luiza Gomes,False,2023-07-26
+36,1,CRM-24416/RN,Dr(a). Nina Moura,True,2018-06-25
+37,5,CRM-40117/RN,Dr(a). Alexia Rodrigues,True,2016-04-07
+38,2,CRM-21032/RN,Dr(a). Vitor Gabriel Sá,True,2024-04-01
+39,5,CRM-70514/RN,Dr(a). Manuela Camargo,True,2016-07-11
+40,3,CRM-3552/RN,Dr(a). Eduarda Marques,True,2016-12-24
+41,2,CRM-41306/RN,Dr(a). Dra. Julia Montenegro,True,2012-01-17
+42,4,CRM-11322/RN,Dr(a). Thiago Caldeira,True,2024-12-13
+43,2,CRM-70822/RN,Dr(a). Letícia Porto,True,2026-10-19
+44,5,CRM-73063/RN,Dr(a). Fernanda Cassiano,True,2020-08-16
+45,4,CRM-56461/RN,Dr(a). Vitor Hugo Vasconcelos,True,2018-05-08
+46,6,CRM-53296/RN,Dr(a). Lorenzo Mendonça,True,2021-01-04
+47,2,CRM-68839/RN,Dr(a). Luiz Miguel das Neves,True,2012-04-27
+48,5,CRM-45313/RN,Dr(a). Isaque Nunes,True,2016-01-23
+49,6,CRM-29864/RN,Dr(a). Ryan Azevedo,True,2013-04-30
+50,1,CRM-31007/RN,Dr(a). Carolina Cardoso,True,2024-12-05
+51,3,CRM-10287/RN,Dr(a). Eloah da Luz,True,2023-03-19
+52,6,CRM-29080/RN,Dr(a). Mariana Cunha,False,2020-12-18
+53,2,CRM-75847/RN,Dr(a). Dra. Gabriela Silva,True,2021-03-01
+54,1,CRM-54354/RN,Dr(a). Maria Fernanda Macedo,True,2017-04-16
+55,4,CRM-47438/RN,Dr(a). Bárbara da Cruz,True,2020-10-17
+56,6,CRM-8100/RN,Dr(a). Lucca Almeida,True,2015-10-24
+57,7,CRM-53772/RN,Dr(a). Heloísa Pastor,True,2021-12-30
+58,5,CRM-33591/RN,Dr(a). Brayan Santos,True,2015-09-26
+59,4,CRM-56296/RN,Dr(a). Ian Azevedo,True,2022-09-22
+60,7,CRM-10880/RN,Dr(a). Sr. Théo da Costa,True,2012-07-10
+61,5,CRM-13833/RN,Dr(a). Raquel Cunha,True,2016-09-22
+62,7,CRM-13224/RN,Dr(a). Renan da Cruz,True,2021-02-28
+63,2,CRM-54269/RN,Dr(a). Maria Luísa Correia,True,2025-05-03
+64,1,CRM-8685/RN,Dr(a). Pedro Fogaça,False,2013-08-05
+65,7,CRM-35760/RN,Dr(a). Nina Siqueira,True,2019-03-13
+66,6,CRM-56444/RN,Dr(a). Beatriz Araújo,False,2012-11-28
+67,4,CRM-73845/RN,Dr(a). Sra. Bianca da Cruz,True,2018-11-02
+68,1,CRM-39890/RN,Dr(a). Vitor Gabriel Machado,True,2015-04-01
+69,3,CRM-72066/RN,Dr(a). Emilly da Mota,True,2014-05-17
+70,7,CRM-77569/RN,Dr(a). Breno Macedo,True,2019-11-10
+71,2,CRM-8455/RN,Dr(a). Beatriz Aragão,True,2025-09-25
+72,6,CRM-9981/RN,Dr(a). Alice Borges,True,2023-01-31
+73,5,CRM-53923/RN,Dr(a). Enzo Jesus,True,2024-10-22
+74,1,CRM-78924/RN,Dr(a). Hadassa Guerra,True,2020-04-01
+75,3,CRM-77503/RN,Dr(a). Mateus Abreu,False,2012-12-26
+76,3,CRM-27772/RN,Dr(a). Rafael da Paz,True,2018-08-18
+77,6,CRM-52876/RN,Dr(a). Dra. Raquel Cassiano,True,2019-03-09
+78,1,CRM-42441/RN,Dr(a). Henrique Araújo,True,2015-03-21
+79,2,CRM-82416/RN,Dr(a). Dra. Ana Liz Souza,True,2021-11-03
+80,2,CRM-28938/RN,Dr(a). Benicio Pacheco,False,2017-04-28

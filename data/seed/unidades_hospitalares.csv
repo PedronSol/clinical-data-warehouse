@@ -1,0 +1,7 @@
+unidade_id,nome,tipo_unidade,ala,andar
+1,PS Central,Pronto_Socorro,Emergência,1
+2,Triagem e Observação,Pronto_Socorro,Observação,1
+3,Enfermaria Clínica A,Internacao,Ala Norte,2
+4,Enfermaria Cirúrgica B,Internacao,Ala Sul,3
+5,UTI Adulto,UTI,UTI Geral,4
+6,Ambulatório Geral,Ambulatorio,Consultórios,1

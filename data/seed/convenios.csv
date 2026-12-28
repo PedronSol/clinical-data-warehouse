@@ -1,0 +1,7 @@
+convenio_id,codigo_ans,nome,modalidade,is_ativo
+1,000000,SUS,SUS,True
+2,326305,Unimed,Plano_Saude,True
+3,417239,Bradesco Saúde,Plano_Saude,True
+4,359017,SulAmérica,Plano_Saude,True
+5,999991,Particular,Particular,True
+6,312456,Amil,Plano_Saude,False
